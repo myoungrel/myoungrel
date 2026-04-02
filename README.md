@@ -59,7 +59,7 @@
 ## Contact
 
 📧 myoungrel@gmail.com  
-📋 [Notion Portfolio](https://bit.ly/ml_notion)
+📋 [Notion Portfolio](https://myounglae.notion.site/560174ee77668211bc5801a897d48260 "포트폴리오 보기")
 
 ---
 
